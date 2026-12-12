@@ -1,0 +1,41 @@
+# ProceduralSpider configuration (HOT_RELOAD unless noted)
+schema-version: 1
+
+limits:
+  # Maximum simultaneously active procedural spiders across the server (HOT_RELOAD)
+  max-spiders: 16
+  # Maximum spiders a single player may spawn with /spider spawn or the Spider tool (HOT_RELOAD)
+  max-spiders-per-player: 4
+  # Minimum scale and maximum scale allowed via commands (HOT_RELOAD)
+  min-scale: 0.35
+  max-scale: 3.5
+
+defaults:
+  # Default preset: spider, cave_spider, hexbot, octobot, quadbot, stealth, octopod, hexapod, quadruped, biped (HOT_RELOAD)
+  preset: spider
+  # Default number of leg segments for new spiders (2..6) (HOT_RELOAD)
+  segments: 4
+  # Default segment length multiplier (0.4..2.5) (HOT_RELOAD)
+  segment-length: 1.0
+  # Default scale for newly spawned spiders (HOT_RELOAD)
+  scale: 1.0
+  # Enable wall/ceiling climbing grip by default (HOT_RELOAD)
+  grip-enabled: true
+  # Enable optical camouflage cloak by default (HOT_RELOAD)
+  cloak-enabled: false
+  # Show red laser dot when aiming with Laser Pointer (HOT_RELOAD)
+  show-laser-dot: true
+
+rendering:
+  # Distance in blocks at which BlockDisplay pieces remain visible (0.5..4.0 view range multiplier) (HOT_RELOAD)
+  view-range: 1.5
+  # Enable spider-to-spider physical repulsion (HOT_RELOAD)
+  spider-repulsion: true
+  # Enable trident impact knockback, torque, and cloak glitching (HOT_RELOAD)
+  trident-interaction: true
+  # Enable water splash, bubble, and wet-leg drip particles (HOT_RELOAD)
+  water-particles: true
+
+security:
+  # Anti-spam cooldown in milliseconds between tool right-click gestures (HOT_RELOAD)
+  tool-cooldown-ms: 180

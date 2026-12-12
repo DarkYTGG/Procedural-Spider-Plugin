@@ -1,0 +1,15 @@
+name: ProceduralSpider
+version: '1.0.0'
+main: com.dark.proceduralspider.ProceduralSpiderPlugin
+api-version: '26.3'
+folia-supported: true
+description: Procedurally animated multi-legged BlockDisplay spider with Damped Least Squares 3D IK, adaptive gait, wall climbing grip, optical camouflage cloak, and rideable controls for Paper/Folia 26.3
+authors: [Dark]
+
+permissions:
+  proceduralspider.use:
+    description: Allows spawning, riding, and controlling procedural spiders with tools and commands
+    default: true
+  proceduralspider.admin:
+    description: Allows clearing all spiders, reloading configuration, and managing server-wide spider limits
+    default: op
