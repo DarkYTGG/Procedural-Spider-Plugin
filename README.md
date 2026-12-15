@@ -1,4 +1,4 @@
-# Procedural-Spider-Plugin
+# Procedural-Plugin
 
 Este plugin fue desarrollado con **fines de estudio**, basado en el plugin original de araña con animación procedural para Minecraft.
 
